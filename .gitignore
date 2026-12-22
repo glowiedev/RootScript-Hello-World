@@ -1,0 +1,6 @@
+.venv/
+node_modules/
+build/
+keys/
+.surfpool/
+.DS_Store

@@ -1,0 +1,2 @@
+# RootBit, the compiler that turns build/main.root into build/main.so.
+rootbit-solana[verify] @ git+https://github.com/SrMessiSOL/rootbit.git@v3.4.0

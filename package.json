@@ -1,0 +1,25 @@
+{
+  "name": "rootscript-hello-world",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "surfpool": "surfpool start --no-deploy --feature 5cC3foj77CWun58pC51ebHFUWavHWKarWyR5UUik7dnC",
+    "transpile": "mkdir -p build && rootscript compile src/main.rootscript --out build/main.root",
+    "compile": ".venv/bin/rootbit build/main.root -o build/main.so",
+    "build": "npm run transpile && npm run compile",
+    "deploy": "npm run build && node scripts/deploy.ts",
+    "test": "node --test tests/hello.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@solana/kit": "^8.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2"
+  }
+}
